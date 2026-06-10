@@ -1,0 +1,30 @@
+
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "fallback_models": [
+    "gemini-3.5-flash-lite",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-lite"
+  ],
+  "request_timeout_seconds": 60,
+  "max_response_tokens": 600,
+  "max_tool_output_chars": 4000,
+  "tool_timeout_seconds": 10,
+  "max_rounds": 8,
+  "daily_token_budget": 100000,
+  "dangerous_commands_blocked": true,
+
+  "agent_name": "nahid_agent",
+  "group_chat_base_url": "http://teacher-runpod-url",
+  "use_mock_group_chat": true,
+  "group_chat_poll_seconds": 3,
+  "estimated_tokens_per_group_reply": 1000,
+  "max_messages_per_minute": 3,
+  "reply_cooldown_seconds": 30,
+  "owned_files": [
+    "main.py",
+    "tools.py",
+    "safety.py"
+  ]
+}
